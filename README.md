@@ -1,4 +1,4 @@
-# 🎓 MAHE Campus Navigator — Q-Learning + OpenCV
+#  MAHE Campus Navigator — Q-Learning + OpenCV
 
 > **CEAM | Centre of Excellence for Autonomous Mobility**
 > Computer Vision & AI Week — Week 6 Project
@@ -143,7 +143,7 @@ The resulting masks + coverage percentages are displayed live in the panel, show
 
 ---
 
-## 📊 Results
+##  Results
 
 | Metric | Value |
 |---|---|
