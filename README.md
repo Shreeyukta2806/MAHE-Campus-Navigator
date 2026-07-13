@@ -165,7 +165,3 @@ The reward chart shows clear convergence — early episodes have noisy negative 
 - **NumPy** — Q-table and array operations
 - **Q-Learning** — tabular reinforcement learning
 ---
-
-##  License
-
-This project is submitted as part of the CEAM Computer Vision & AI Week programme at MAHE Bengaluru.
