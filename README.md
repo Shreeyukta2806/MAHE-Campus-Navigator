@@ -57,7 +57,7 @@ The 10×10 grid maps real MAHE Bengaluru landmarks to cells:
 
 ---
 
-## 🔧 Project Structure
+##  Project Structure
 
 ```
 MAHE-Campus-Navigator/
@@ -164,16 +164,6 @@ The reward chart shows clear convergence — early episodes have noisy negative 
 - **OpenCV 5.x** — HSV colour segmentation (perception layer)
 - **NumPy** — Q-table and array operations
 - **Q-Learning** — tabular reinforcement learning
-
----
-
-##  Author
-
-**Shreeyukta Priya**
-Student, Manipal Academy of Higher Education (MAHE) Bengaluru
-Centre of Excellence for Autonomous Mobility (CEAM)
-IEEE SMC | IEEE CIS Research
-
 ---
 
 ##  License
