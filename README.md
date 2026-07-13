@@ -12,15 +12,15 @@
 
 ---
 
-## 🎬 Demo
+##  Demo
 
-📹 **[Watch Full Demo Video](https://drive.google.com/file/d/1DLDFAwXk7Bv62P0so1Oemq_lVpqKuSh9/view?usp=sharing)**
+ **[Watch Full Demo Video](https://drive.google.com/file/d/1DLDFAwXk7Bv62P0so1Oemq_lVpqKuSh9/view?usp=sharing)**
 
 The MAHE-AV (with Honey on board) learns to navigate from **Gate 3** to **Gate 1** across the MAHE Bengaluru campus, dodging stray dogs and students, entirely through trial-and-error Q-Learning.
 
 ---
 
-## 📌 What This Project Does
+##  What This Project Does
 
 This project simulates an **autonomous vehicle navigation task** on a 10×10 grid modelled after the real MAHE Bengaluru campus layout. Two AI techniques work together:
 
@@ -33,7 +33,7 @@ After **350 training episodes**, the agent switches to **Demo mode** and runs th
 
 ---
 
-## 🏫 Campus Grid Layout
+##  Campus Grid Layout
 
 The 10×10 grid maps real MAHE Bengaluru landmarks to cells:
 
@@ -71,7 +71,7 @@ MAHE-Campus-Navigator/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ```bash
 # Clone the repo
@@ -86,7 +86,7 @@ Requires **Python 3.9 or higher**.
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ```bash
 python main.py
@@ -103,7 +103,7 @@ python main.py
 
 ---
 
-## 🧠 How It Works
+##  How It Works
 
 ### 1. Environment (`grid_world.py`)
 - 10×10 grid with 32 named building zones mirroring the real campus
@@ -157,7 +157,7 @@ The reward chart shows clear convergence — early episodes have noisy negative 
 
 ---
 
-## 🗂️ Technologies Used
+##  Technologies Used
 
 - **Python 3.11**
 - **Pygame 2.x** — grid rendering and game loop
@@ -167,7 +167,7 @@ The reward chart shows clear convergence — early episodes have noisy negative 
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Shreeyukta Priya**
 Student, Manipal Academy of Higher Education (MAHE) Bengaluru
@@ -176,6 +176,6 @@ IEEE SMC | IEEE CIS Research
 
 ---
 
-## 📄 License
+##  License
 
 This project is submitted as part of the CEAM Computer Vision & AI Week programme at MAHE Bengaluru.
